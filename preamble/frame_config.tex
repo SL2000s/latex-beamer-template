@@ -1,0 +1,57 @@
+\usefonttheme{default}
+% \usefonttheme{structurebold}
+% \usefonttheme{structurebolditalic}
+% \usefonttheme{structuresmallcapsserif}
+% \usefonttheme{structureitalicsserif}
+% \usefonttheme{serif}
+
+% \usetheme{default}
+% \usetheme{Antibes}
+% \usetheme{Berlin}
+\usetheme{Boadilla}
+% \usetheme{Copenhagen}
+% \usetheme{Darmstadt}
+% \usetheme{Madrid}
+% \usetheme{Szeged}
+% \usetheme{Warsaw}
+
+\usecolortheme{default}
+% \usecolortheme{beaver}
+% \usecolortheme{beetle}
+% \usecolortheme{seahorse}
+% \usecolortheme{wolverine}
+
+
+\setbeamertemplate{navigation symbols}{
+  % \insertslidenavigationsymbol            % next/prev slide
+  % \insertframenavigationsymbol            % jump between frames
+  % \insertsubsectionnavigationsymbol
+  % \insertsectionnavigationsymbol
+  % \insertdocnavigationsymbol              % start/end
+  % \insertbackfindforwardnavigationsymbol  % search-like navigation
+  % \tiny \insertframenumber{} / \inserttotalframenumber
+}
+
+\setbeamertemplate{footline}{
+  \leavevmode
+  \hbox{
+    \begin{beamercolorbox}[wd=\paperwidth,ht=2.5ex,dp=1ex,right]{footline}
+      \insertframenumber{} / \inserttotalframenumber\hspace{1em}
+    \end{beamercolorbox}
+  }
+}
+
+\newcommand{\slideCommentFill}{blue!5}
+\newcommand{\slideCommentCorners}{rounded corners}
+\newcommand{\slideCommentInnerSep}{4pt}
+
+\newenvironment{pauseenumerate}{\begin{enumerate}[<+->]}{\end{enumerate}}
+\newenvironment{pauseitemize}{\begin{itemize}[<+->]}{\end{itemize}}
+
+\ifeditingmode
+  \AtBeginDocument{%
+    \renewcommand{\pause}[1][]{}%
+    \renewenvironment{pauseenumerate}{\begin{enumerate}}{\end{enumerate}}%
+    \renewenvironment{pauseitemize}{\begin{itemize}}{\end{itemize}}%
+  }
+\fi

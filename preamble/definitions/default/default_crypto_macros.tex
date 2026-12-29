@@ -1,0 +1,78 @@
+% Secret sharing
+\newcommand{\party}[1]{P_{#1}}
+\newcommand{\parties}{\mathcal{P}}
+\newcommand{\corruptParties}{\mathcal{C}}
+\newcommand{\honestParties}{\mathcal{H}}
+\newcommand{\numParties}{n}
+\newcommand{\threshold}{t}
+\newcommand{\sharing}[1]{\bracketsDouble{#1}}
+\newcommand{\sharingWithDeg}[2]{\sharing{#1}^{\parentheses{#2}}}
+\newcommand{\shareShort}[2]{#1_{#2}}
+\newcommand{\shareShortWithDeg}[3]{\share{#1}{#2}^{\parentheses{#3}}}
+\newcommand{\shareLong}[2]{\sharing{#1}_{#2}}
+\newcommand{\shareLongWithDeg}[3]{\share{#1}{#2}^{\parentheses{#3}}}
+\newcommand{\share}[2]{\shareShort{#1}{#2}}
+\newcommand{\shareWithDeg}[3]{\shareShort{#1}{#2}{#3}}
+\newcommand{\partyEvaluationPointPlain}{\alpha}
+\newcommand{\partyEvaluationPoint}[1]{\partyEvaluationPointPlain_{#1}}
+\newcommand{\shareProtocol}{\ensuremath{\mathsf{share}}}
+\newcommand{\shareProtocolWithInput}[1]{\shareProtocol\parenthesesNoSpace{#1}}
+\newcommand{\reconstructProtocol}{\ensuremath{\mathsf{rec}}}
+\newcommand{\reconstructProtocolWithInput}[1]{\reconstructProtocol\parenthesesNoSpace{#1}}
+\newcommand{\secret}{s}
+\newcommand{\secretSpace}{\mathcal{M}}
+\newcommand{\shareSpace}{\mathcal{R}}
+
+% Protocols
+\newcommand{\protocolPlain}{\Pi}
+\newcommand{\protocol}[1]{\protocolPlain_{\text{#1}}}
+\newcommand{\abortSymbol}{\bot}
+\newcommand{\nonAbortSymbol}{\top}
+
+% Functionalities and UC
+\newcommand{\functionalityPlain}{\ensuremath{\mathcal{F}}}
+\newcommand{\functionality}[1]{\ensuremath{\functionalityPlain_{\textsf{#1}}}}
+\newcommand{\environment}{\ensuremath{\mathcal{Z}}}
+\newcommand{\adversary}{\ensuremath{\mathcal{A}}}
+\newcommand{\simulator}{\ensuremath{\mathcal{S}}}
+\newcommand{\sid}{\ensuremath{\mathsf{sid}}}
+\newcommand{\cmd}[2]{\ensuremath{\left(\mathsf{#1},\sid,#2\right)}}
+\newcommand{\cmde}[1]{\ensuremath{(\mathsf{#1},\sid)}}
+
+% Security
+\newcommand{\securityParameter}{\lambda}
+\newcommand{\statisticalSecurityParameter}{\securityParameter_{\mathrm{s}}}
+\newcommand{\computationalSecurityParameter}{\securityParameter_{\mathrm{c}}}
+
+% Statistical Distance and Indistinguishability
+\newcommand{\statisticalDistancePlain}{\mathsf{SD}}
+\newcommand{\statisticalDistance}[2]{\statisticalDistancePlain\parenthesesNoSpace{#1,#2}}
+\newcommand{\statisticalDistanceDefault}{\statisticalDistance{X}{Y}}
+\newcommand{\statisticallyIndistinguishable}{\stackrel{\mathrm{s}}{\approx}}
+
+% Discrete Gaussian
+\newcommand{\DGPlainUnparameterized}{\mathcal{D}}
+\newcommand{\DGPlainParameterizedDomainMeanStd}[3]{\DGPlainUnparameterized_{#1,#2,#3}}
+\newcommand{\DGPlainParameterizedDefault}{\DGPlainParameterizedDomainMeanStd{\Z}{\DGMean}{\DGStd}}
+\newcommand{\DGDomainMeanStdInp}[4]{\DGPlainParameterizedDomainMeanStd{#1}{#2}{#3}\parenthesesNoSpace{#4}}
+\newcommand{\DGDefault}{\DGDomainMeanStdInp{\Z}{\DGMean}{\DGStd}{\DGInputVar}}
+\newcommand{\DGInputVar}{x}
+\newcommand{\DGMean}{\mu}
+\newcommand{\DGStd}{\sigma}
+
+% Negligible
+\newcommand{\negligiblePlain}{\mathsf{negl}}
+\newcommand{\negligible}[1]{\negligiblePlain\parenthesesNoSpace{#1}}
+\newcommand{\negligibleDefault}{\negligible{\securityParameter}}
+
+% Polynomials
+\newcommand{\indeterminate}{X}
+\newcommand{\polynomialRing}[2]{#1\bracketsNoSpace{#2}}
+\newcommand{\realPolynomialRingDefault}{\polynomialRing{\R}{\indeterminate}}
+\newcommand{\quotientPolynomialRing}[3]{\polynomialRing{#1}{#2}/{#3}}
+\newcommand{\quotientPolynomialRingParentheses}[3]{\polynomialRing{#1}{#2}/{\parentheses{#3}}}
+
+% Circuit
+\newcommand{\circuit}{C}
+\newcommand{\circuitSize}{\abs{\circuit}}
+\newcommand{\circuitDepth}{D}

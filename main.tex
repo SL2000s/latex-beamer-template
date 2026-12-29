@@ -1,0 +1,38 @@
+\documentclass[14pt]{beamer}
+
+\newif\ifeditingmode
+\editingmodetrue
+% \editingmodefalse
+
+\input{preamble/preamble.tex}
+
+\title[Template]{Template}
+% \subtitle{Subtitle}
+\author[Ljungbeck]{Simon~Ljungbeck\inst{1}}
+
+\institute[DTU, LU]{
+  \inst{1}Technical University of Denmark
+  \and
+  \inst{2}Lund University
+}
+
+\date{\today}
+
+\begin{document}
+
+\section{Introduction}
+\input{frames/title.tex}
+% \input{frames/outline.tex}
+% \input{frames/outline_current_section.tex}
+
+\section{Conclusion}
+\input{frames/thanks.tex}
+
+\appendix
+\input{frames/references.tex}
+
+\ifeditingmode
+  \input{resources/temporary_sections/temporary_sections.tex}
+\fi
+
+\end{document}
